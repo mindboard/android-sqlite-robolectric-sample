@@ -1,0 +1,18 @@
+
+# Android SQLite Robolectric Sample
+
+Env:
+
+```bash
+ $ java --version
+openjdk 21.0.11 2026-04-21
+OpenJDK Runtime Environment (build 21.0.11+10-1-24.04.2-Ubuntu)
+OpenJDK 64-Bit Server VM (build 21.0.11+10-1-24.04.2-Ubuntu, mixed mode, sharing)
+```
+
+Usage:
+
+```bash
+./gradlew test
+```
+
